@@ -2,7 +2,7 @@
 
 This sample node application demonstrates how to create a Smartsheet webhook and handle callback events.
 
-Smartsheet webhook documentation is here [http://smartsheet-platform.github.io/api-docs/#webhooks](http://smartsheet-platform.github.io/api-docs/#webhooks)
+Smartsheet webhook documentation is here [https://developers.smartsheet.com/api/smartsheet/webhook-event-types](https://developers.smartsheet.com/api/smartsheet/webhook-event-types)
 
 ## Installation
 
